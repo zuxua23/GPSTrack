@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "188121049362",
+    "project_id": "gps-7f216",
+    "storage_bucket": "gps-7f216.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188121049362:android:117d77405b297346222bcb",
+        "android_client_info": {
+          "package_name": "com.example.gpstracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoYPyYoSfLuuf98ZXJGPzabdoqmM0ijWs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
